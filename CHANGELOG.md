@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 2.3.0
+
+- Eight task skills that combine the tools to finish a job: `research-a-question`, `find-places`, `find-products`, `search-forums`, `find-images-and-videos`, `search-by-location`, `check-ai-answers` and `build-a-list`. They read a page with `web_access_fetch` only after you confirm that CAPTCHA solving is off for the key the connection uses. The four existing skills are unchanged.
+
 ## 2.2.1
 
 - The `read-page` and `send-request` skills no longer tell the agent to send `solveCaptcha: false`, which the tools refuse before any request is made. Their access rules say instead that the connection's String key decides whether a challenge page is attempted, and that a key made at sign-in starts with solving off.
