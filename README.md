@@ -14,7 +14,7 @@ Web search, content extraction, and site mapping, returned as clean, LLM-ready M
 Or run `/add-plugin string-web-access` in chat.
 
 Sign-in uses OAuth, so there is no API key to paste. Don't have an account? Create one at
-[portal.usestring.ai](https://portal.usestring.ai).
+[portal.usestring.ai](https://portal.usestring.ai/sign-up?utm_source=cursor-plugin).
 
 ## MCP
 
